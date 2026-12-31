@@ -4,7 +4,7 @@
 
 **AI Engineer** who turns messy documents into working software with OCR, FastAPI and NLP.
 
-**Live portfolio:** https://YOUR-SITE.netlify.app
+**Live portfolio:** https://ragini-gond.netlify.app
 
 ## What I build
 | Project | What it does | Tech |
